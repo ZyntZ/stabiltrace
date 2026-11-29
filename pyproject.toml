@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stabiltrace"
+version = "0.5.0"
+description = "Анализ данных стабильности лекарственных препаратов с явными допущениями и воспроизводимым паспортом расчёта"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {file = "LICENSE"}
+authors = [{name = "Соколова Анна Николаевна", email = "asok.sci@gmail.com"}]
+dependencies = ["numpy>=2.0,<3", "scipy>=1.13,<2", "pandas>=2.2,<3", "matplotlib>=3.9,<4"]
+
+[project.urls]
+Repository = "https://github.com/ZyntZ/stabiltrace"
+Issues = "https://github.com/ZyntZ/stabiltrace/issues"
+
+[project.optional-dependencies]
+test = ["pytest>=8,<10", "pyarrow>=18,<24"]
+dev = ["build>=1", "python-docx>=1", "python-pptx>=1", "pillow>=10", "pymupdf>=1.24"]
+
+[project.scripts]
+stabiltrace = "stabiltrace.__main__:main"
+stabiltrace-app = "stabiltrace.app:main"
+stabiltrace-prepare = "stabiltrace.samples:main"
+stabiltrace-bundle = "stabiltrace.bundle:main"
+
+[tool.setuptools.packages.find]
+where = ["prototype"]
+include = ["stabiltrace*"]
+
+[tool.setuptools.package-data]
+stabiltrace = ["data/*.csv", "data/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["prototype/tests"]
