@@ -1,0 +1,11 @@
+{
+  "reference_runs": 31,
+  "model_matches": 31,
+  "unique_reference_inputs": 28,
+  "published_subsets": 6,
+  "max_root_abs_error_months": 2.3758985244981545e-05,
+  "max_p_slope_abs_error": 4.3076653355456074e-14,
+  "max_p_intercept_abs_error": 8.026912468039882e-14,
+  "old_reference_cases_with_diagnostics": 25,
+  "published_cases_with_diagnostics": 4
+}

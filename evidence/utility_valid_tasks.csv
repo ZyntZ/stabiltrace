@@ -1,0 +1,7 @@
+case,raw_injections,independent_samples,raw_engine_core_status,adapter_task_success,correct_preparation_baseline_task_success,model_match,root_difference_months,source_members_accounted
+paired,42,21,INVALID_DATA,True,True,True,0.0,True
+triplicate,63,21,INVALID_DATA,True,True,True,0.0,True
+six_injections,126,21,INVALID_DATA,True,True,True,0.0,True
+unbalanced,51,21,INVALID_DATA,True,True,True,0.0,True
+one_injection,21,21,INVALID_DATA,True,True,True,0.0,True
+rounding_2dec,84,21,INVALID_DATA,True,True,True,0.0,True

@@ -1,0 +1,331 @@
+{
+  "method": "UNWEIGHTED_ARITHMETIC_MEAN_PER_DECLARED_INDEPENDENT_SAMPLE",
+  "raw_rows": 42,
+  "independent_samples": 21,
+  "aggregation": [
+    {
+      "output_record_id": "sample:s000",
+      "sample_id": "s000",
+      "source_record_ids": [
+        "s000_i0",
+        "s000_i1"
+      ],
+      "replicate_ids": [
+        "i0",
+        "i1"
+      ],
+      "n_injections": 2,
+      "arithmetic_mean": 100.0548490743558,
+      "within_sample_sd": 0.023948932554519287
+    },
+    {
+      "output_record_id": "sample:s001",
+      "sample_id": "s001",
+      "source_record_ids": [
+        "s001_i0",
+        "s001_i1"
+      ],
+      "replicate_ids": [
+        "i0",
+        "i1"
+      ],
+      "n_injections": 2,
+      "arithmetic_mean": 99.45280286087672,
+      "within_sample_sd": 0.012027905853404427
+    },
+    {
+      "output_record_id": "sample:s002",
+      "sample_id": "s002",
+      "source_record_ids": [
+        "s002_i0",
+        "s002_i1"
+      ],
+      "replicate_ids": [
+        "i0",
+        "i1"
+      ],
+      "n_injections": 2,
+      "arithmetic_mean": 99.41508121524517,
+      "within_sample_sd": 0.004956860303235709
+    },
+    {
+      "output_record_id": "sample:s003",
+      "sample_id": "s003",
+      "source_record_ids": [
+        "s003_i0",
+        "s003_i1"
+      ],
+      "replicate_ids": [
+        "i0",
+        "i1"
+      ],
+      "n_injections": 2,
+      "arithmetic_mean": 99.08930164895042,
+      "within_sample_sd": 0.037611784203201666
+    },
+    {
+      "output_record_id": "sample:s004",
+      "sample_id": "s004",
+      "source_record_ids": [
+        "s004_i0",
+        "s004_i1"
+      ],
+      "replicate_ids": [
+        "i0",
+        "i1"
+      ],
+      "n_injections": 2,
+      "arithmetic_mean": 98.20881366604232,
+      "within_sample_sd": 0.03909348772856709
+    },
+    {
+      "output_record_id": "sample:s005",
+      "sample_id": "s005",
+      "source_record_ids": [
+        "s005_i0",
+        "s005_i1"
+      ],
+      "replicate_ids": [
+        "i0",
+        "i1"
+      ],
+      "n_injections": 2,
+      "arithmetic_mean": 97.6056076887648,
+      "within_sample_sd": 0.05679495292402878
+    },
+    {
+      "output_record_id": "sample:s006",
+      "sample_id": "s006",
+      "source_record_ids": [
+        "s006_i0",
+        "s006_i1"
+      ],
+      "replicate_ids": [
+        "i0",
+        "i1"
+      ],
+      "n_injections": 2,
+      "arithmetic_mean": 97.14301127257012,
+      "within_sample_sd": 0.0059894001974947295
+    },
+    {
+      "output_record_id": "sample:s007",
+      "sample_id": "s007",
+      "source_record_ids": [
+        "s007_i0",
+        "s007_i1"
+      ],
+      "replicate_ids": [
+        "i0",
+        "i1"
+      ],
+      "n_injections": 2,
+      "arithmetic_mean": 99.94307633337816,
+      "within_sample_sd": 0.061945106054442284
+    },
+    {
+      "output_record_id": "sample:s008",
+      "sample_id": "s008",
+      "source_record_ids": [
+        "s008_i0",
+        "s008_i1"
+      ],
+      "replicate_ids": [
+        "i0",
+        "i1"
+      ],
+      "n_injections": 2,
+      "arithmetic_mean": 99.63697579164923,
+      "within_sample_sd": 0.012597396586409832
+    },
+    {
+      "output_record_id": "sample:s009",
+      "sample_id": "s009",
+      "source_record_ids": [
+        "s009_i0",
+        "s009_i1"
+      ],
+      "replicate_ids": [
+        "i0",
+        "i1"
+      ],
+      "n_injections": 2,
+      "arithmetic_mean": 99.12645209303676,
+      "within_sample_sd": 0.03138356256650501
+    },
+    {
+      "output_record_id": "sample:s010",
+      "sample_id": "s010",
+      "source_record_ids": [
+        "s010_i0",
+        "s010_i1"
+      ],
+      "replicate_ids": [
+        "i0",
+        "i1"
+      ],
+      "n_injections": 2,
+      "arithmetic_mean": 99.07829163547532,
+      "within_sample_sd": 0.0006261796941437614
+    },
+    {
+      "output_record_id": "sample:s011",
+      "sample_id": "s011",
+      "source_record_ids": [
+        "s011_i0",
+        "s011_i1"
+      ],
+      "replicate_ids": [
+        "i0",
+        "i1"
+      ],
+      "n_injections": 2,
+      "arithmetic_mean": 98.7000025483772,
+      "within_sample_sd": 0.0005086868341608497
+    },
+    {
+      "output_record_id": "sample:s012",
+      "sample_id": "s012",
+      "source_record_ids": [
+        "s012_i0",
+        "s012_i1"
+      ],
+      "replicate_ids": [
+        "i0",
+        "i1"
+      ],
+      "n_injections": 2,
+      "arithmetic_mean": 97.85188552556102,
+      "within_sample_sd": 0.0343013042983215
+    },
+    {
+      "output_record_id": "sample:s013",
+      "sample_id": "s013",
+      "source_record_ids": [
+        "s013_i0",
+        "s013_i1"
+      ],
+      "replicate_ids": [
+        "i0",
+        "i1"
+      ],
+      "n_injections": 2,
+      "arithmetic_mean": 97.32290341725424,
+      "within_sample_sd": 0.0011112710192638744
+    },
+    {
+      "output_record_id": "sample:s014",
+      "sample_id": "s014",
+      "source_record_ids": [
+        "s014_i0",
+        "s014_i1"
+      ],
+      "replicate_ids": [
+        "i0",
+        "i1"
+      ],
+      "n_injections": 2,
+      "arithmetic_mean": 100.08415168160536,
+      "within_sample_sd": 0.04562679521799092
+    },
+    {
+      "output_record_id": "sample:s015",
+      "sample_id": "s015",
+      "source_record_ids": [
+        "s015_i0",
+        "s015_i1"
+      ],
+      "replicate_ids": [
+        "i0",
+        "i1"
+      ],
+      "n_injections": 2,
+      "arithmetic_mean": 99.485327356681,
+      "within_sample_sd": 0.020356241645411673
+    },
+    {
+      "output_record_id": "sample:s016",
+      "sample_id": "s016",
+      "source_record_ids": [
+        "s016_i0",
+        "s016_i1"
+      ],
+      "replicate_ids": [
+        "i0",
+        "i1"
+      ],
+      "n_injections": 2,
+      "arithmetic_mean": 99.34637514113486,
+      "within_sample_sd": 0.02693359601251215
+    },
+    {
+      "output_record_id": "sample:s017",
+      "sample_id": "s017",
+      "source_record_ids": [
+        "s017_i0",
+        "s017_i1"
+      ],
+      "replicate_ids": [
+        "i0",
+        "i1"
+      ],
+      "n_injections": 2,
+      "arithmetic_mean": 98.74740113185078,
+      "within_sample_sd": 0.028057485045423908
+    },
+    {
+      "output_record_id": "sample:s018",
+      "sample_id": "s018",
+      "source_record_ids": [
+        "s018_i0",
+        "s018_i1"
+      ],
+      "replicate_ids": [
+        "i0",
+        "i1"
+      ],
+      "n_injections": 2,
+      "arithmetic_mean": 98.71812105423533,
+      "within_sample_sd": 0.0016576620676348073
+    },
+    {
+      "output_record_id": "sample:s019",
+      "sample_id": "s019",
+      "source_record_ids": [
+        "s019_i0",
+        "s019_i1"
+      ],
+      "replicate_ids": [
+        "i0",
+        "i1"
+      ],
+      "n_injections": 2,
+      "arithmetic_mean": 97.83101333602248,
+      "within_sample_sd": 0.033791512185993355
+    },
+    {
+      "output_record_id": "sample:s020",
+      "sample_id": "s020",
+      "source_record_ids": [
+        "s020_i0",
+        "s020_i1"
+      ],
+      "replicate_ids": [
+        "i0",
+        "i1"
+      ],
+      "n_injections": 2,
+      "arithmetic_mean": 97.08672477456186,
+      "within_sample_sd": 0.018193653945389795
+    }
+  ],
+  "strata": {
+    "product_id": "synthetic_A",
+    "attribute": "assay",
+    "storage_condition": "25C_60RH",
+    "package_id": "vial_A"
+  },
+  "independence_is_user_declaration": true,
+  "source_canonical_sha256": "02838a63d2d2dbbd7371a4a627f396ace16ae8f2052ce14df7eeb3c2955df687",
+  "warning": "No weighting by number of injections. Distinct sample IDs do not prove independent sampling. Assay-method acceptance, censoring, rounding, within-batch correlation, time units and validity of aggregation need subject-matter review."
+}

@@ -1,0 +1,7 @@
+changed_file,detected,reason
+input.csv,True,HASH_MISMATCH:input.csv
+context.json,True,HASH_MISMATCH:context.json
+settings.json,True,HASH_MISMATCH:settings.json
+result.json,True,HASH_MISMATCH:result.json
+report.html,True,HASH_MISMATCH:report.html
+preparation.json,True,HASH_MISMATCH:preparation.json

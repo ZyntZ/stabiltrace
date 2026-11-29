@@ -1,0 +1,28 @@
+{
+  "created_utc": "2026-11-14T14:40:45.912179+00:00",
+  "purpose": "Technical task utility, not human usability, industry benefit, regulatory validation or financial return",
+  "comparators": [
+    "v0.4 strict core on raw sample-level export",
+    "v0.4 core after explicit competent preparation and grouping",
+    "v0.5 sample adapter + same core"
+  ],
+  "tasks": {
+    "valid_replicate_exports": 6,
+    "unsafe_exports": 6,
+    "evidence_integrity_cases": 6
+  },
+  "primary_endpoints": [
+    "successful valid exports with exact independent-sample counts",
+    "equality against correctly prepared reference inputs",
+    "rejection of declared unsafe transformations",
+    "trace from sample to included injections",
+    "portable replay of report with change detection"
+  ],
+  "not_endpoints": [
+    "human minutes saved",
+    "accuracy for future batches",
+    "industrial risk reduction",
+    "GMP compliance"
+  ],
+  "decision_rule": "Claim only endpoints directly observed. Publish failures, runtime overhead, limitations and capability-specific comparator differences."
+}

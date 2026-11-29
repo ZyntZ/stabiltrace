@@ -1,0 +1,18 @@
+{
+  "version": "0.5.0",
+  "python": "3.13.7",
+  "tests_passed": 203,
+  "reference_model_matches": 31,
+  "utility_valid_tasks_pass": 6,
+  "utility_valid_tasks_total": 6,
+  "unsafe_tasks_blocked": 6,
+  "unsafe_tasks_total": 6,
+  "evidence_tampering_detected": 6,
+  "independent_samples_per_valid_task": 21,
+  "human_participants": 0,
+  "cloud_CI_run": false,
+  "github_published": false,
+  "wheel_installed_separately": true,
+  "real_browser_run": false,
+  "source_protocol_sha256": "067306d96ba2d795589536f5aea5f9087931f63f7dc363799628b8643b881b66"
+}

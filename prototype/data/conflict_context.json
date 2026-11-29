@@ -1,0 +1,17 @@
+{
+  "profile": "EAEU_69",
+  "storage": "room",
+  "product_scope": "nonbiological_chemical_drug",
+  "accelerated_change": true,
+  "low_change_variability": false,
+  "amenable": true,
+  "analysis_performed": true,
+  "supporting_evidence": true,
+  "expert_classification_confirmed": true,
+  "independent_observations_confirmed": true,
+  "requested_months": 24,
+  "conditions": "СИНТЕТИЧЕСКИЙ ПРИМЕР: условия и экспертные подтверждения заданы для тестирования, не получены от производителя",
+  "attribute": "Количественное содержание, учебный показатель",
+  "unit": "%LC",
+  "intermediate_change": false
+}

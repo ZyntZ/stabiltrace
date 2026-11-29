@@ -1,0 +1,16 @@
+{
+  "profile": "EAEU_69",
+  "storage": "room",
+  "product_scope": "nonbiological_chemical_drug",
+  "accelerated_change": false,
+  "low_change_variability": false,
+  "amenable": true,
+  "analysis_performed": true,
+  "supporting_evidence": true,
+  "expert_classification_confirmed": true,
+  "independent_observations_confirmed": true,
+  "requested_months": 24,
+  "conditions": "Учебный сценарий: комнатное хранение; не условия производителя",
+  "attribute": "Количественное содержание, учебный показатель",
+  "unit": "%LC"
+}

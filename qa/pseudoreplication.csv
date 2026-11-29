@@ -1,0 +1,3 @@
+method,n_runs,reported_n,event_count,event_rate,wilson_low,wilson_high,mean_se_at_true_crossing
+independent_sample_means,10000,21,511,0.0511,0.04695388984871269,0.055590863888480745,0.3116702175831842
+injections_as_independent,10000,126,2666,0.2666,0.258024228571699,0.2753550218677328,0.12243390495461558

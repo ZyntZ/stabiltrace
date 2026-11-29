@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Если используете этот код или его результаты, цитируйте программный пакет и первоисточники данных отдельно."
+title: "StabilTrace: расчёт и обоснование сроков годности лекарственных препаратов"
+type: software
+authors:
+  - family-names: "Соколова"
+    given-names: "Анна Николаевна"
+    affiliation: "Южный федеральный университет"
+    email: "asok.sci@gmail.com"
+version: 0.5.0
+date-released: 2026-11-14
+license: GPL-3.0-only
+repository-code: "https://github.com/ZyntZ/stabiltrace"
+keywords:
+  - stability study
+  - shelf life
+  - ICH Q1E
+  - reproducibility
+abstract: >-
+  Инструмент анализа данных исследований стабильности: отбор модели, правила экстраполяции
+  по ICH Q1E и Решению Коллегии ЕЭК № 69, отказ от расчёта при недостаточных данных,
+  паспорт расчёта и воспроизводимый повторный прогон.

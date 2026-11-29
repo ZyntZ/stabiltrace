@@ -1,0 +1,7 @@
+case,blocked,reason
+mixed_storage,True,MIXED_STRATUM_REQUIRES_SELECTION:storage_condition
+metadata_conflict,True,SAMPLE_METADATA_CONFLICT:s000
+duplicate_record,True,DUPLICATE_RECORD_ID
+duplicate_injection,True,DUPLICATE_SAMPLE_REPLICATE
+unknown_independence,True,INDEPENDENT_SAMPLE_DECLARATION_REQUIRED
+nonfinite_value,True,FINITE_REAL_REQUIRED:value

@@ -1,0 +1,17 @@
+{
+  "profile": "EAEU_69",
+  "storage": "room",
+  "product_scope": "nonbiological_chemical_drug",
+  "conditions": "200 mg/2 mL; 25 ± 2 °C / 60 ± 5% RH; inverted vial; Pavcnik et al. 2024 Table S5",
+  "attribute": "mono-S-oxo-sugammadex IMP1",
+  "unit": "%",
+  "accelerated_change": null,
+  "intermediate_change": null,
+  "low_change_variability": null,
+  "amenable": null,
+  "analysis_performed": true,
+  "supporting_evidence": null,
+  "expert_classification_confirmed": false,
+  "independent_observations_confirmed": false,
+  "requested_months": 24
+}

@@ -1,0 +1,25 @@
+{
+  "valid_tasks": 6,
+  "valid_prepared_correctly": 6,
+  "competent_preparation_baseline_correct": 6,
+  "unsafe_tasks": 6,
+  "unsafe_blocked": 6,
+  "main_model_matches": 6,
+  "max_root_difference_months": 0.0,
+  "all_injections_traceable": true,
+  "packet_replay": {
+    "integrity": "PASS",
+    "replay": "PASS",
+    "authentication": "NOT_PROVIDED",
+    "preparation_recomputed": true,
+    "same_engine": true
+  },
+  "single_file_changes_detected": 6,
+  "runtime_median_ms": {
+    "adapter_preparation": 19.214384500003234,
+    "explicit_reference_preparation": 2.348697499996888
+  },
+  "human_participants": 0,
+  "human_time_savings_measured": false,
+  "limits": "Six constructed task fixtures are not six independent industrial studies. Additional validation adds runtime; no automatic financial benefit. Integrity is not authenticity; preparation replay requires included raw injection data; distinct sample IDs do not prove independence."
+}
