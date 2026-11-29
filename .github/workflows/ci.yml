@@ -1,0 +1,28 @@
+name: tests-and-replay
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m pip install --upgrade pip
+      - run: python -m pip install ".[test]"
+      - run: python -m pytest -q --junitxml=qa/ci_tests.xml
+      - run: python scripts/utility_benchmark.py
+      - run: python scripts/verify_all_references.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: evidence-python-${{ matrix.python }}
+          path: |
+            qa/ci_tests.xml
+            evidence/utility_summary.json
+            evidence/utility_valid_tasks.csv
+            evidence/utility_unsafe_tasks.csv
+            evidence/demo_calculation.zip

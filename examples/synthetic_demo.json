@@ -1,0 +1,123 @@
+{
+  "status": "ANALYSIS_COMPLETE_NOT_APPROVAL",
+  "review_reasons": [],
+  "analysis": {
+    "status": "CROSSING_FOUND",
+    "model": "pooled",
+    "p_slope": 0.41434907803076326,
+    "p_intercept": 0.5230029574314918,
+    "alpha": 0.05,
+    "alpha_pool": 0.25,
+    "spec": 95.0,
+    "direction": "decrease",
+    "strict": true,
+    "horizon_months": 60.0,
+    "n": 21,
+    "batches": [
+      "A",
+      "B",
+      "C"
+    ],
+    "observed_months_conservative": 24.0,
+    "crossing_months": 40.0661467721093,
+    "per_batch": {
+      "A": {
+        "status": "CROSSING_FOUND",
+        "months": 40.0661467721093
+      },
+      "B": {
+        "status": "CROSSING_FOUND",
+        "months": 40.0661467721093
+      },
+      "C": {
+        "status": "CROSSING_FOUND",
+        "months": 40.0661467721093
+      }
+    },
+    "diagnostics": [],
+    "diagnostic_p": {
+      "curvature": 0.9024173339312423,
+      "shapiro": 0.15283950215962266,
+      "levene": 0.1506222749329834
+    },
+    "repeat_time_rows": 0,
+    "fit": {
+      "beta": [
+        99.9765694173889,
+        -0.11842494684045643
+      ],
+      "cov_unscaled": [
+        [
+          0.1297405189620757,
+          -0.007984031936127739
+        ],
+        [
+          -0.007984031936127739,
+          0.0007762253271235304
+        ]
+      ],
+      "rss": 0.4636544335942285,
+      "df": 19
+    },
+    "assumptions": "Fixed batches; independent observations; linear trend and common residual variance. Diagnostic non-rejection does not establish these assumptions."
+  },
+  "rule": {
+    "status": "CEILING_CALCULATED_NOT_APPROVAL",
+    "ceiling_months": 36.0,
+    "rule_id": "EAEU_69_217_ANALYSIS",
+    "source": "https://docs.eaeunion.org/docs/ru-ru/01417663/clcd_14052018_69",
+    "profile": "EAEU_69_2018_amendment86_2020",
+    "notes": []
+  },
+  "requested_assessment": {
+    "limiting_factors": [
+      "rule_ceiling"
+    ],
+    "requested_months": 24.0,
+    "screening_limit_months": 36.0,
+    "result": "WITHIN_SCREENED_LIMITS_NOT_APPROVED"
+  },
+  "model_sensitivity": {
+    "status": "COMPARATOR_CALCULATED",
+    "crossing_months": 36.98748867897039,
+    "per_batch": {
+      "A": {
+        "status": "CROSSING_FOUND",
+        "months": 36.98748867897039
+      },
+      "B": {
+        "status": "CROSSING_FOUND",
+        "months": 40.948124948842626
+      },
+      "C": {
+        "status": "CROSSING_FOUND",
+        "months": 38.292226835057456
+      }
+    },
+    "model": "separate",
+    "requested_period_conflict": false
+  },
+  "version": "0.5.0",
+  "provenance": {
+    "canonical_input_sha256": "356c5c1e9dd3c6fa01eb05ab52ea9a956bc72a0ad14ac2c162c7149461c13d96",
+    "engine_sha256": "042100b6c9721757e900bd5c1fe01da5e406fed27912fecadbe0b3f577ba66aa",
+    "package_sha256": "fbf6e8ae1a42543b48019965a6ad49a2fd017ea47fa07b30d34ee37ffce1f0bb",
+    "context_sha256": "9474058623531d75dee3392ff653a6ad265a0fd0803824c86c9f08243d7dce2a",
+    "settings_sha256": "03da602912a22268e1d58d8daaec22f27dde0dfee56e0de123a2c5f8fd30c10e",
+    "settings": {
+      "spec": 95.0,
+      "direction": "decrease",
+      "strict": true,
+      "horizon_months": 60.0,
+      "alpha": 0.05,
+      "alpha_pool": 0.25
+    },
+    "python": "3.13.18",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.1"
+  },
+  "disclaimer": "Research prototype. No GMP validation; no manufacturing or regulatory approval; no future-batch risk guarantee.",
+  "raw_context_sha256": "03a0ce43adf84cd11e419e871e63a57f2abf6f61c4466c70358e7515c8cea1de",
+  "raw_input_sha256": "f8fdb938f680dd575ea4491fee4a2de7d953bea70eddd2cb231a1ea5b087b882"
+}
