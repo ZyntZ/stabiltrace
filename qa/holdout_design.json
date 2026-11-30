@@ -1,0 +1,28 @@
+{
+  "seed_hetero": 20261105,
+  "n": 1000,
+  "cases": [
+    {
+      "id": "holdout_hetero",
+      "slopes": [
+        -0.1,
+        -0.12,
+        -0.145
+      ],
+      "request": 35,
+      "sigma": 0.35
+    },
+    {
+      "id": "holdout_control_near_limit",
+      "slopes": [
+        -0.1,
+        -0.12,
+        -0.115
+      ],
+      "request": 36,
+      "sigma": 0.35
+    }
+  ],
+  "control_seed_offset": 1,
+  "scope": "Two scenarios; the control is not equivalent to identical batches and is not evidence for approval quality. Probabilities are Monte Carlo scenario properties."
+}

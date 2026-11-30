@@ -163,7 +163,7 @@ def fit_analysis(data,spec,direction="decrease",strict=True,alpha=.05,alpha_pool
 
 
 def extrapolation_rule(X,context):
-    result={"status":"EXPERT_REVIEW_REQUIRED","ceiling_months":None,"rule_id":None,"source":SOURCE_69,"profile":"EAEU_69_2018_amendment86_2020","notes":[]}
+    result={"status":"EXPERT_REVIEW_REQUIRED","ceiling_months":None,"rule_id":None,"source":SOURCE_69,"source_ich":SOURCE_ICH,"profile":"EAEU_69_2018_amendment86_2020","notes":[]}
     if not isinstance(context, dict): result["notes"]=["CONTEXT_OBJECT_REQUIRED"];return result
     if not finite_real(X) or X<=0: result["notes"]=["INVALID_OBSERVATION_DURATION"];return result
     try:

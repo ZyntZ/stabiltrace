@@ -16,8 +16,8 @@
   },
   "single_file_changes_detected": 6,
   "runtime_median_ms": {
-    "adapter_preparation": 19.214384500003234,
-    "explicit_reference_preparation": 2.348697499996888
+    "adapter_preparation": 19.479340499856335,
+    "explicit_reference_preparation": 2.309630000127072
   },
   "human_participants": 0,
   "human_time_savings_measured": false,

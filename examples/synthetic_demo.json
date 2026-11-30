@@ -66,6 +66,7 @@
     "ceiling_months": 36.0,
     "rule_id": "EAEU_69_217_ANALYSIS",
     "source": "https://docs.eaeunion.org/docs/ru-ru/01417663/clcd_14052018_69",
+    "source_ich": "https://database.ich.org/sites/default/files/Q1E_Guideline.pdf",
     "profile": "EAEU_69_2018_amendment86_2020",
     "notes": []
   },
@@ -100,8 +101,8 @@
   "version": "0.5.0",
   "provenance": {
     "canonical_input_sha256": "356c5c1e9dd3c6fa01eb05ab52ea9a956bc72a0ad14ac2c162c7149461c13d96",
-    "engine_sha256": "042100b6c9721757e900bd5c1fe01da5e406fed27912fecadbe0b3f577ba66aa",
-    "package_sha256": "fbf6e8ae1a42543b48019965a6ad49a2fd017ea47fa07b30d34ee37ffce1f0bb",
+    "engine_sha256": "4975ebbca5c95f552e5e19188d1d17b36ede859334f9df817dfb59e733113f44",
+    "package_sha256": "168d27c56d9f522cd062606a4a15a54c6da9a8b1586efc2c7fed898e1bc7e3ce",
     "context_sha256": "9474058623531d75dee3392ff653a6ad265a0fd0803824c86c9f08243d7dce2a",
     "settings_sha256": "03da602912a22268e1d58d8daaec22f27dde0dfee56e0de123a2c5f8fd30c10e",
     "settings": {

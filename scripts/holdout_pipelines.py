@@ -11,11 +11,13 @@ spec=importlib.util.spec_from_file_location('old_stabiltrace',OLD/'stabiltrace/_
 old=importlib.import_module('old_stabiltrace.engine')
 D=pd.read_csv(NEW/'data/synthetic_linear.csv');ctx=json.loads((NEW/'data/synthetic_context.json').read_text())
 dp=ROOT/'qa/holdout_design.json'
-if not dp.exists(): raise SystemExit('Нет qa/holdout_design.json: дизайн holdout-прогона в репозиторий не входит.')
-design=json.loads(dp.read_text());seed=design['seed'];N=design['n'];rows=[];examples=[]
+if dp.exists():design=json.loads(dp.read_text())
+else:design={'seed_hetero':20261105,'n':1000,'cases':[{'id':'holdout_hetero','slopes':[-.10,-.12,-.145],'request':35,'sigma':.35},{'id':'holdout_control_near_limit','slopes':[-.10,-.12,-.115],'request':36,'sigma':.35}],'control_seed_offset':1,'scope':'Two scenarios; the control is not equivalent to identical batches and is not evidence for approval quality. Probabilities are Monte Carlo scenario properties.'}
+(ROOT/'qa/holdout_design.json').write_text(json.dumps(design,ensure_ascii=False,indent=2))
+seed=design['seed_hetero'];N=design['n'];rows=[];examples=[]
 for item in design['cases']:
  scenario=item['id'];slopes=item['slopes'];req=item['request']
- rng=np.random.default_rng(seed if 'hetero' in scenario else seed+1);idx=np.repeat(np.arange(3),7);times=D.time_month.to_numpy()
+ rng=np.random.default_rng(seed if 'hetero' in scenario else seed+design.get('control_seed_offset',1));idx=np.repeat(np.arange(3),7);times=D.time_month.to_numpy()
  for k in range(N):
   d=D.copy();d['value']=100+np.array(slopes)[idx]*times+rng.normal(0,item['sigma'],len(D));context={**ctx,'requested_months':req}
   a=old.safe_analyze(d,95,context=context);b=new.safe_analyze(d,95,context=context)

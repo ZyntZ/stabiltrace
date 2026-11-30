@@ -4,9 +4,11 @@
 
 ```sh
 python -m pip install -e ".[test]"
-python -m pytest -q                     # 204 автоматические проверки
+python -m pytest -q                     # 206 автоматических проверок
 python scripts/verify_all_references.py # сверка с эталонами, посчитанными в R
 python scripts/utility_benchmark.py     # подготовка повторных инъекций: 6 верных и 6 опасных кейсов
+python scripts/compare_pipelines.py     # сквозной прогон на 2×1000 симуляциях, qa/full_pipeline_summary.csv
+python scripts/holdout_pipelines.py     # второй набор симуляций, qa/holdout_pipeline_summary.csv
 stabiltrace-bundle verify evidence/demo_calculation.zip --replay
 ```
 

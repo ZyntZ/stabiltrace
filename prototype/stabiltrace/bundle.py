@@ -17,10 +17,10 @@ def strict_json(text):
             d[k]=v
         return d
     def bad(x):raise ValueError('NONFINITE_JSON:'+x)
-    return json.loads(text,object_pairs_hook=pairs,parse_constant=bad)
+    return json.loads(text.lstrip('\ufeff'),object_pairs_hook=pairs,parse_constant=bad)
 
 def table_from_text(text):
-    return pd.read_csv(io.StringIO(text),dtype={'record_id':str,'batch':str,'unit':str},keep_default_na=False,na_values=[''],float_precision='round_trip')
+    return pd.read_csv(io.StringIO(text.lstrip('\ufeff')),dtype={'record_id':str,'batch':str,'unit':str},keep_default_na=False,na_values=[''],float_precision='round_trip')
 
 def create_bundle(csv_text,context,settings,path,preparation=None,source_samples_csv=None):
     settings={'spec':settings['spec'],'direction':settings.get('direction','decrease'),'horizon':settings.get('horizon',60.)}

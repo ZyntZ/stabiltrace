@@ -46,7 +46,7 @@ def generate_report(data,context,result,stem):
 def main():
     p=argparse.ArgumentParser();p.add_argument("--input",required=True);p.add_argument("--context",required=True);p.add_argument("--spec",type=float,required=True);p.add_argument("--direction",choices=["decrease","increase"],default="decrease");p.add_argument("--out",required=True);p.add_argument("--horizon",type=float,default=60.);args=p.parse_args()
     try:
-        d=pd.read_csv(args.input,dtype={"record_id":str,"batch":str,"unit":str},keep_default_na=False,na_values=[""],float_precision="round_trip")
+        d=pd.read_csv(args.input,dtype={"record_id":str,"batch":str,"unit":str},keep_default_na=False,na_values=[""],float_precision="round_trip",encoding="utf-8-sig")
         def reject_constant(value):
             raise ValueError("NON_FINITE_JSON_CONSTANT:"+value)
         def no_duplicate_keys(pairs):
@@ -55,7 +55,7 @@ def main():
                 if k in obj: raise ValueError("DUPLICATE_CONTEXT_KEY:"+k)
                 obj[k]=v
             return obj
-        ctx=json.loads(Path(args.context).read_text(encoding="utf-8"),parse_constant=reject_constant,object_pairs_hook=no_duplicate_keys)
+        ctx=json.loads(Path(args.context).read_text(encoding="utf-8-sig"),parse_constant=reject_constant,object_pairs_hook=no_duplicate_keys)
     except (OSError, ValueError, pd.errors.ParserError) as exc:
         stem=Path(args.out);stem.parent.mkdir(parents=True,exist_ok=True)
         r={"status":"INPUT_READ_ERROR","reason":str(exc),"analysis":None}

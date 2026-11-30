@@ -29,14 +29,14 @@ def strict_json(text):
    d[k]=v
   return d
  def bad(v):raise ValueError('NONFINITE_JSON_CONSTANT:'+v)
- return json.loads(text,object_pairs_hook=pairs,parse_constant=bad)
+ return json.loads(text.lstrip('\ufeff'),object_pairs_hook=pairs,parse_constant=bad)
 
 def analyze_payload(payload):
  if not isinstance(payload,dict):raise ValueError('REQUEST_OBJECT_REQUIRED')
  for key in ('csv','context_text'):
   if not isinstance(payload.get(key),str):raise ValueError('TEXT_FIELD_REQUIRED:'+key)
  types={k:str for k in ('record_id','sample_id','replicate_id','batch','unit','product_id','attribute','storage_condition','package_id')}
- data=pd.read_csv(io.StringIO(payload['csv']),dtype=types,keep_default_na=False,na_values=[''],float_precision='round_trip')
+ data=pd.read_csv(io.StringIO(payload['csv'].lstrip('\ufeff')),dtype=types,keep_default_na=False,na_values=[''],float_precision='round_trip')
  preparation=None
  if payload.get('sample_mode'):
   data,preparation=prepare_samples(data,independent_samples_confirmed=payload.get('independent_samples_confirmed') is True)

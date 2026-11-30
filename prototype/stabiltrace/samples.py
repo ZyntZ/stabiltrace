@@ -46,7 +46,7 @@ def prepare_samples(data, *, independent_samples_confirmed=False):
 
 def read_sample_csv(path):
     types={c:str for c in SAMPLE_COLUMNS+STRATA if c not in ('value','time_month')}
-    return pd.read_csv(path,dtype=types,keep_default_na=False,na_values=[''],float_precision='round_trip')
+    return pd.read_csv(path,dtype=types,keep_default_na=False,na_values=[''],float_precision='round_trip',encoding='utf-8-sig')
 
 def main():
     import argparse

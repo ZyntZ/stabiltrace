@@ -76,3 +76,15 @@ def test_app_samples_bundle_replay(raw,ctx,tmp_path):
 def test_app_samples_requires_declaration(raw,ctx):
  from stabiltrace.app import analyze_payload
  with pytest.raises(ValueError,match='DECLARATION'):analyze_payload({'csv':raw.to_csv(index=False),'context_text':json.dumps(ctx),'spec':95,'sample_mode':True})
+
+def test_utf8_bom_inputs_accepted(tmp_path,ctx):
+ d=pd.read_csv(BASE/'data/synthetic_linear.csv')
+ csv=tmp_path/'bom.csv';csv.write_bytes(b'\xef\xbb\xbf'+d.to_csv(index=False).encode())
+ js=tmp_path/'bom.json';js.write_bytes(b'\xef\xbb\xbf'+json.dumps(ctx).encode())
+ from stabiltrace.bundle import table_from_text,strict_json
+ assert len(table_from_text(csv.read_text(encoding='utf-8-sig')))==len(d)
+ assert strict_json(js.read_text(encoding='utf-8-sig'))['profile']=='EAEU_69'
+ r=safe_analyze(table_from_text(csv.read_text(encoding='utf-8-sig')),95,context=strict_json(js.read_text(encoding='utf-8-sig')))
+ assert r['status']=='ANALYSIS_COMPLETE_NOT_APPROVAL'
+ assert strict_json('\ufeff{"a":1}')['a']==1
+ assert len(table_from_text('\ufeff'+d.to_csv(index=False)))==len(d)
