@@ -25,4 +25,4 @@ python -m stabiltrace --input data/model_selection_challenge.csv --context data/
 - Технические пределы прототипа: до 5000 записей и 30 серий.
 - Коды выхода: `0` — команда выполнена (результат может требовать экспертного рассмотрения), `2` — ошибка ввода. Для автоматизации читать `status` и `requested_assessment` в JSON.
 
-Лицензия — GPL-3.0 (`LICENSE`), происхождение и лицензии данных — `DATA_LICENSE.md` и `data/PUBLISHED_DATA.md`. Дизайн данных и протокол пользовательской проверки — `../docs/HUMAN_STUDY_PROTOCOL.md`.
+Лицензия — GPL-3.0 (`../LICENSE`), происхождение и лицензии данных — `DATA_LICENSE.md` и `data/PUBLISHED_DATA.md`. Дизайн данных и протокол пользовательской проверки — `../docs/HUMAN_STUDY_PROTOCOL.md`.
