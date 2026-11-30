@@ -4,7 +4,7 @@ import numpy as np
 import pandas as pd
 ROOT=Path(__file__).resolve().parents[1];P=ROOT/'prototype';sys.path.insert(0,str(P))
 from stabiltrace.engine import fit_analysis, mean_limit
-ref=pd.read_parquet(P/'reference_rerun/all_reference_results.parquet')
+ref=pd.read_parquet(P/'reference/all_reference_results.parquet')
 pub=pd.read_parquet(P/'reference/published_reference.parquet')
 rows=[];naive=[]
 for _,r in pd.concat([ref,pub],ignore_index=True).iterrows():

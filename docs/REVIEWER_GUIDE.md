@@ -4,7 +4,7 @@
 
 ```sh
 python -m pip install -e ".[test]"
-python -m pytest -q                     # 203 автоматические проверки
+python -m pytest -q                     # 204 автоматические проверки
 python scripts/verify_all_references.py # сверка с эталонами, посчитанными в R
 python scripts/utility_benchmark.py     # подготовка повторных инъекций: 6 верных и 6 опасных кейсов
 stabiltrace-bundle verify evidence/demo_calculation.zip --replay

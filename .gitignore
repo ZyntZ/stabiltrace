@@ -12,5 +12,6 @@ private_data/
 personal_documents/
 .DS_Store
 
-!qa/*.log
 prototype/outputs/
+qa/full_pipeline_monte_carlo.csv
+qa/holdout_pipeline_raw.csv
