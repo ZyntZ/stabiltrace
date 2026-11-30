@@ -1,0 +1,508 @@
+...................................................................FFFFF [ 43%]
+FFFFFFFFFFFFFFFFFFFF..............................................FFFFFF [ 87%]
+.....................                                                    [100%]
+=================================== FAILURES ===================================
+________________________ test_external_reference[cics] _________________________
+
+case = 'cics'
+
+    @pytest.mark.parametrize("case",REF["case"].tolist())
+    def test_external_reference(case):
+     r=REF[REF["case"]==case].iloc[0];d=pd.read_csv(BASE/"data"/(case+".csv"))
+     a=fit_analysis(d,r.spec,"decrease" if r.direction=="lower" else "increase")
+     assert a["model"]=={"cics":"pooled","dics":"common_slope","dids":"separate"}[r.model]
+>    assert abs(a["crossing_months"]-r.root_aligned)<3e-5
+E    assert np.float64(0.499703470778897) < 3e-05
+E     +  where np.float64(0.499703470778897) = abs((25.496059718677213 - np.float64(25.99576318945611)))
+E     +    where np.float64(25.99576318945611) = case                        cics\nmodel                       cics\nspec                        95.0\ndirection          ...intercept             0.634657\nroot_aligned           25.995763\nroot_individual_MSE    23.148042\nName: 0, dtype: object.root_aligned
+
+tests/test_engine.py:89: AssertionError
+________________________ test_external_reference[dics] _________________________
+
+case = 'dics'
+
+    @pytest.mark.parametrize("case",REF["case"].tolist())
+    def test_external_reference(case):
+     r=REF[REF["case"]==case].iloc[0];d=pd.read_csv(BASE/"data"/(case+".csv"))
+     a=fit_analysis(d,r.spec,"decrease" if r.direction=="lower" else "increase")
+     assert a["model"]=={"cics":"pooled","dics":"common_slope","dids":"separate"}[r.model]
+>    assert abs(a["crossing_months"]-r.root_aligned)<3e-5
+E    assert np.float64(0.6874067459292874) < 3e-05
+E     +  where np.float64(0.6874067459292874) = abs((22.7098595175887 - np.float64(23.397266263517988)))
+E     +    where np.float64(23.397266263517988) = case                        dics\nmodel                       dics\nspec                        95.0\ndirection          ...intercept             0.000002\nroot_aligned           23.397266\nroot_individual_MSE    23.115959\nName: 1, dtype: object.root_aligned
+
+tests/test_engine.py:89: AssertionError
+________________________ test_external_reference[dids] _________________________
+
+case = 'dids'
+
+    @pytest.mark.parametrize("case",REF["case"].tolist())
+    def test_external_reference(case):
+     r=REF[REF["case"]==case].iloc[0];d=pd.read_csv(BASE/"data"/(case+".csv"))
+     a=fit_analysis(d,r.spec,"decrease" if r.direction=="lower" else "increase")
+     assert a["model"]=={"cics":"pooled","dics":"common_slope","dids":"separate"}[r.model]
+>    assert abs(a["crossing_months"]-r.root_aligned)<3e-5
+E    assert np.float64(0.5254878182328753) < 3e-05
+E     +  where np.float64(0.5254878182328753) = abs((15.0806357652199 - np.float64(15.606123583452776)))
+E     +    where np.float64(15.606123583452776) = case                        dids\nmodel                       dids\nspec                        95.0\ndirection          ...intercept                  0.0\nroot_aligned           15.606124\nroot_individual_MSE    15.844875\nName: 2, dtype: object.root_aligned
+
+tests/test_engine.py:89: AssertionError
+________________________ test_external_reference[exp2] _________________________
+
+case = 'exp2'
+
+    @pytest.mark.parametrize("case",REF["case"].tolist())
+    def test_external_reference(case):
+     r=REF[REF["case"]==case].iloc[0];d=pd.read_csv(BASE/"data"/(case+".csv"))
+     a=fit_analysis(d,r.spec,"decrease" if r.direction=="lower" else "increase")
+     assert a["model"]=={"cics":"pooled","dics":"common_slope","dids":"separate"}[r.model]
+>    assert abs(a["crossing_months"]-r.root_aligned)<3e-5
+E    assert np.float64(1.2418770233745526) < 3e-05
+E     +  where np.float64(1.2418770233745526) = abs((29.745163192254783 - np.float64(30.987040215629335)))
+E     +    where np.float64(30.987040215629335) = case                        exp2\nmodel                       dids\nspec                         0.5\ndirection          ...intercept                  0.0\nroot_aligned            30.98704\nroot_individual_MSE    31.555488\nName: 3, dtype: object.root_aligned
+
+tests/test_engine.py:89: AssertionError
+________________________ test_external_reference[exp4] _________________________
+
+case = 'exp4'
+
+    @pytest.mark.parametrize("case",REF["case"].tolist())
+    def test_external_reference(case):
+     r=REF[REF["case"]==case].iloc[0];d=pd.read_csv(BASE/"data"/(case+".csv"))
+     a=fit_analysis(d,r.spec,"decrease" if r.direction=="lower" else "increase")
+     assert a["model"]=={"cics":"pooled","dics":"common_slope","dids":"separate"}[r.model]
+>    assert abs(a["crossing_months"]-r.root_aligned)<3e-5
+E    assert np.float64(0.6248920322612008) < 3e-05
+E     +  where np.float64(0.6248920322612008) = abs((22.850158808982446 - np.float64(23.475050841243647)))
+E     +    where np.float64(23.475050841243647) = case                        exp4\nmodel                       dics\nspec                        95.0\ndirection          ...intercept                  0.0\nroot_aligned           23.475051\nroot_individual_MSE    23.115959\nName: 4, dtype: object.root_aligned
+
+tests/test_engine.py:89: AssertionError
+______________________ test_external_reference[b2_b3_b4] _______________________
+
+case = 'b2_b3_b4'
+
+    @pytest.mark.parametrize("case",REF["case"].tolist())
+    def test_external_reference(case):
+     r=REF[REF["case"]==case].iloc[0];d=pd.read_csv(BASE/"data"/(case+".csv"))
+     a=fit_analysis(d,r.spec,"decrease" if r.direction=="lower" else "increase")
+     assert a["model"]=={"cics":"pooled","dics":"common_slope","dids":"separate"}[r.model]
+>    assert abs(a["crossing_months"]-r.root_aligned)<3e-5
+E    assert np.float64(0.732702311083937) < 3e-05
+E     +  where np.float64(0.732702311083937) = abs((21.99754716284764 - np.float64(22.730249473931575)))
+E     +    where np.float64(22.730249473931575) = case                    b2_b3_b4\nmodel                       dics\nspec                        95.0\ndirection          ...intercept             0.000002\nroot_aligned           22.730249\nroot_individual_MSE    23.115959\nName: 5, dtype: object.root_aligned
+
+tests/test_engine.py:89: AssertionError
+______________________ test_external_reference[b2_b3_b5] _______________________
+
+case = 'b2_b3_b5'
+
+    @pytest.mark.parametrize("case",REF["case"].tolist())
+    def test_external_reference(case):
+     r=REF[REF["case"]==case].iloc[0];d=pd.read_csv(BASE/"data"/(case+".csv"))
+     a=fit_analysis(d,r.spec,"decrease" if r.direction=="lower" else "increase")
+     assert a["model"]=={"cics":"pooled","dics":"common_slope","dids":"separate"}[r.model]
+>    assert abs(a["crossing_months"]-r.root_aligned)<3e-5
+E    assert np.float64(0.7137618263100016) < 3e-05
+E     +  where np.float64(0.7137618263100016) = abs((21.7953037741481 - np.float64(22.5090656004581)))
+E     +    where np.float64(22.5090656004581) = case                    b2_b3_b5\nmodel                       dics\nspec                        95.0\ndirection          ...intercept             0.010749\nroot_aligned           22.509066\nroot_individual_MSE    23.115959\nName: 6, dtype: object.root_aligned
+
+tests/test_engine.py:89: AssertionError
+______________________ test_external_reference[b2_b3_b7] _______________________
+
+case = 'b2_b3_b7'
+
+    @pytest.mark.parametrize("case",REF["case"].tolist())
+    def test_external_reference(case):
+     r=REF[REF["case"]==case].iloc[0];d=pd.read_csv(BASE/"data"/(case+".csv"))
+     a=fit_analysis(d,r.spec,"decrease" if r.direction=="lower" else "increase")
+     assert a["model"]=={"cics":"pooled","dics":"common_slope","dids":"separate"}[r.model]
+>    assert abs(a["crossing_months"]-r.root_aligned)<3e-5
+E    assert np.float64(0.741552247311251) < 3e-05
+E     +  where np.float64(0.741552247311251) = abs((22.19967744087327 - np.float64(22.94122968818452)))
+E     +    where np.float64(22.94122968818452) = case                    b2_b3_b7\nmodel                       dics\nspec                        95.0\ndirection          ...intercept             0.011266\nroot_aligned            22.94123\nroot_individual_MSE    23.115959\nName: 7, dtype: object.root_aligned
+
+tests/test_engine.py:89: AssertionError
+______________________ test_external_reference[b2_b3_b8] _______________________
+
+case = 'b2_b3_b8'
+
+    @pytest.mark.parametrize("case",REF["case"].tolist())
+    def test_external_reference(case):
+     r=REF[REF["case"]==case].iloc[0];d=pd.read_csv(BASE/"data"/(case+".csv"))
+     a=fit_analysis(d,r.spec,"decrease" if r.direction=="lower" else "increase")
+     assert a["model"]=={"cics":"pooled","dics":"common_slope","dids":"separate"}[r.model]
+>    assert abs(a["crossing_months"]-r.root_aligned)<3e-5
+E    assert np.float64(0.9775119357937321) < 3e-05
+E     +  where np.float64(0.9775119357937321) = abs((19.01694083959533 - np.float64(19.99445277538906)))
+E     +    where np.float64(19.99445277538906) = case                    b2_b3_b8\nmodel                       dics\nspec                        95.0\ndirection          ...intercept             0.015928\nroot_aligned           19.994453\nroot_individual_MSE    15.844875\nName: 8, dtype: object.root_aligned
+
+tests/test_engine.py:89: AssertionError
+______________________ test_external_reference[b2_b4_b5] _______________________
+
+case = 'b2_b4_b5'
+
+    @pytest.mark.parametrize("case",REF["case"].tolist())
+    def test_external_reference(case):
+     r=REF[REF["case"]==case].iloc[0];d=pd.read_csv(BASE/"data"/(case+".csv"))
+     a=fit_analysis(d,r.spec,"decrease" if r.direction=="lower" else "increase")
+     assert a["model"]=={"cics":"pooled","dics":"common_slope","dids":"separate"}[r.model]
+>    assert abs(a["crossing_months"]-r.root_aligned)<3e-5
+E    assert np.float64(0.5624666329565642) < 3e-05
+E     +  where np.float64(0.5624666329565642) = abs((23.944380118007974 - np.float64(24.506846750964538)))
+E     +    where np.float64(24.506846750964538) = case                    b2_b4_b5\nmodel                       dics\nspec                        95.0\ndirection          ...intercept                  0.0\nroot_aligned           24.506847\nroot_individual_MSE    23.148042\nName: 9, dtype: object.root_aligned
+
+tests/test_engine.py:89: AssertionError
+______________________ test_external_reference[b2_b4_b7] _______________________
+
+case = 'b2_b4_b7'
+
+    @pytest.mark.parametrize("case",REF["case"].tolist())
+    def test_external_reference(case):
+     r=REF[REF["case"]==case].iloc[0];d=pd.read_csv(BASE/"data"/(case+".csv"))
+     a=fit_analysis(d,r.spec,"decrease" if r.direction=="lower" else "increase")
+     assert a["model"]=={"cics":"pooled","dics":"common_slope","dids":"separate"}[r.model]
+>    assert abs(a["crossing_months"]-r.root_aligned)<3e-5
+E    assert np.float64(0.5637894848436744) < 3e-05
+E     +  where np.float64(0.5637894848436744) = abs((24.680150954478055 - np.float64(25.24394043932173)))
+E     +    where np.float64(25.24394043932173) = case                    b2_b4_b7\nmodel                       dics\nspec                        95.0\ndirection          ...ntercept                  0.0\nroot_aligned            25.24394\nroot_individual_MSE    23.326371\nName: 10, dtype: object.root_aligned
+
+tests/test_engine.py:89: AssertionError
+______________________ test_external_reference[b2_b4_b8] _______________________
+
+case = 'b2_b4_b8'
+
+    @pytest.mark.parametrize("case",REF["case"].tolist())
+    def test_external_reference(case):
+     r=REF[REF["case"]==case].iloc[0];d=pd.read_csv(BASE/"data"/(case+".csv"))
+     a=fit_analysis(d,r.spec,"decrease" if r.direction=="lower" else "increase")
+     assert a["model"]=={"cics":"pooled","dics":"common_slope","dids":"separate"}[r.model]
+>    assert abs(a["crossing_months"]-r.root_aligned)<3e-5
+E    assert np.float64(0.5396905288829004) < 3e-05
+E     +  where np.float64(0.5396905288829004) = abs((14.962116821043486 - np.float64(15.501807349926386)))
+E     +    where np.float64(15.501807349926386) = case                    b2_b4_b8\nmodel                       dids\nspec                        95.0\ndirection          ...ntercept                  0.0\nroot_aligned           15.501807\nroot_individual_MSE    15.844875\nName: 11, dtype: object.root_aligned
+
+tests/test_engine.py:89: AssertionError
+______________________ test_external_reference[b2_b5_b7] _______________________
+
+case = 'b2_b5_b7'
+
+    @pytest.mark.parametrize("case",REF["case"].tolist())
+    def test_external_reference(case):
+     r=REF[REF["case"]==case].iloc[0];d=pd.read_csv(BASE/"data"/(case+".csv"))
+     a=fit_analysis(d,r.spec,"decrease" if r.direction=="lower" else "increase")
+     assert a["model"]=={"cics":"pooled","dics":"common_slope","dids":"separate"}[r.model]
+>    assert abs(a["crossing_months"]-r.root_aligned)<3e-5
+E    assert np.float64(0.499703470778897) < 3e-05
+E     +  where np.float64(0.499703470778897) = abs((25.496059718677213 - np.float64(25.99576318945611)))
+E     +    where np.float64(25.99576318945611) = case                    b2_b5_b7\nmodel                       cics\nspec                        95.0\ndirection          ...ntercept             0.634657\nroot_aligned           25.995763\nroot_individual_MSE    23.148042\nName: 12, dtype: object.root_aligned
+
+tests/test_engine.py:89: AssertionError
+______________________ test_external_reference[b2_b5_b8] _______________________
+
+case = 'b2_b5_b8'
+
+    @pytest.mark.parametrize("case",REF["case"].tolist())
+    def test_external_reference(case):
+     r=REF[REF["case"]==case].iloc[0];d=pd.read_csv(BASE/"data"/(case+".csv"))
+     a=fit_analysis(d,r.spec,"decrease" if r.direction=="lower" else "increase")
+     assert a["model"]=={"cics":"pooled","dics":"common_slope","dids":"separate"}[r.model]
+>    assert abs(a["crossing_months"]-r.root_aligned)<3e-5
+E    assert np.float64(0.5757776351033037) < 3e-05
+E     +  where np.float64(0.5757776351033037) = abs((14.482572189524797 - np.float64(15.0583498246281)))
+E     +    where np.float64(15.0583498246281) = case                    b2_b5_b8\nmodel                       dids\nspec                        95.0\ndirection          ...ntercept             0.691556\nroot_aligned            15.05835\nroot_individual_MSE    15.844875\nName: 13, dtype: object.root_aligned
+
+tests/test_engine.py:89: AssertionError
+______________________ test_external_reference[b2_b7_b8] _______________________
+
+case = 'b2_b7_b8'
+
+    @pytest.mark.parametrize("case",REF["case"].tolist())
+    def test_external_reference(case):
+     r=REF[REF["case"]==case].iloc[0];d=pd.read_csv(BASE/"data"/(case+".csv"))
+     a=fit_analysis(d,r.spec,"decrease" if r.direction=="lower" else "increase")
+     assert a["model"]=={"cics":"pooled","dics":"common_slope","dids":"separate"}[r.model]
+>    assert abs(a["crossing_months"]-r.root_aligned)<3e-5
+E    assert np.float64(0.5614062042683781) < 3e-05
+E     +  where np.float64(0.5614062042683781) = abs((14.671471958507345 - np.float64(15.232878162775723)))
+E     +    where np.float64(15.232878162775723) = case                    b2_b7_b8\nmodel                       dids\nspec                        95.0\ndirection          ...ntercept             0.636804\nroot_aligned           15.232878\nroot_individual_MSE    15.844875\nName: 14, dtype: object.root_aligned
+
+tests/test_engine.py:89: AssertionError
+______________________ test_external_reference[b3_b4_b5] _______________________
+
+case = 'b3_b4_b5'
+
+    @pytest.mark.parametrize("case",REF["case"].tolist())
+    def test_external_reference(case):
+     r=REF[REF["case"]==case].iloc[0];d=pd.read_csv(BASE/"data"/(case+".csv"))
+     a=fit_analysis(d,r.spec,"decrease" if r.direction=="lower" else "increase")
+     assert a["model"]=={"cics":"pooled","dics":"common_slope","dids":"separate"}[r.model]
+>    assert abs(a["crossing_months"]-r.root_aligned)<3e-5
+E    assert np.float64(0.6874067459292874) < 3e-05
+E     +  where np.float64(0.6874067459292874) = abs((22.7098595175887 - np.float64(23.397266263517988)))
+E     +    where np.float64(23.397266263517988) = case                    b3_b4_b5\nmodel                       dics\nspec                        95.0\ndirection          ...ntercept             0.000002\nroot_aligned           23.397266\nroot_individual_MSE    23.115959\nName: 15, dtype: object.root_aligned
+
+tests/test_engine.py:89: AssertionError
+______________________ test_external_reference[b3_b4_b7] _______________________
+
+case = 'b3_b4_b7'
+
+    @pytest.mark.parametrize("case",REF["case"].tolist())
+    def test_external_reference(case):
+     r=REF[REF["case"]==case].iloc[0];d=pd.read_csv(BASE/"data"/(case+".csv"))
+     a=fit_analysis(d,r.spec,"decrease" if r.direction=="lower" else "increase")
+     assert a["model"]=={"cics":"pooled","dics":"common_slope","dids":"separate"}[r.model]
+>    assert abs(a["crossing_months"]-r.root_aligned)<3e-5
+E    assert np.float64(0.7232742261829053) < 3e-05
+E     +  where np.float64(0.7232742261829053) = abs((23.313470637736383 - np.float64(24.03674486391929)))
+E     +    where np.float64(24.03674486391929) = case                    b3_b4_b7\nmodel                       dics\nspec                        95.0\ndirection          ...ntercept             0.000004\nroot_aligned           24.036745\nroot_individual_MSE    23.115959\nName: 16, dtype: object.root_aligned
+
+tests/test_engine.py:89: AssertionError
+______________________ test_external_reference[b3_b4_b8] _______________________
+
+case = 'b3_b4_b8'
+
+    @pytest.mark.parametrize("case",REF["case"].tolist())
+    def test_external_reference(case):
+     r=REF[REF["case"]==case].iloc[0];d=pd.read_csv(BASE/"data"/(case+".csv"))
+     a=fit_analysis(d,r.spec,"decrease" if r.direction=="lower" else "increase")
+     assert a["model"]=={"cics":"pooled","dics":"common_slope","dids":"separate"}[r.model]
+>    assert abs(a["crossing_months"]-r.root_aligned)<3e-5
+E    assert np.float64(0.8994499960449183) < 3e-05
+E     +  where np.float64(0.8994499960449183) = abs((18.751497621453666 - np.float64(19.650947617498584)))
+E     +    where np.float64(19.650947617498584) = case                    b3_b4_b8\nmodel                       dics\nspec                        95.0\ndirection          ...ntercept              0.00006\nroot_aligned           19.650948\nroot_individual_MSE    15.844875\nName: 17, dtype: object.root_aligned
+
+tests/test_engine.py:89: AssertionError
+______________________ test_external_reference[b3_b5_b7] _______________________
+
+case = 'b3_b5_b7'
+
+    @pytest.mark.parametrize("case",REF["case"].tolist())
+    def test_external_reference(case):
+     r=REF[REF["case"]==case].iloc[0];d=pd.read_csv(BASE/"data"/(case+".csv"))
+     a=fit_analysis(d,r.spec,"decrease" if r.direction=="lower" else "increase")
+     assert a["model"]=={"cics":"pooled","dics":"common_slope","dids":"separate"}[r.model]
+>    assert abs(a["crossing_months"]-r.root_aligned)<3e-5
+E    assert np.float64(0.6998749366727672) < 3e-05
+E     +  where np.float64(0.6998749366727672) = abs((22.93851133438811 - np.float64(23.638386271060877)))
+E     +    where np.float64(23.638386271060877) = case                    b3_b5_b7\nmodel                       dics\nspec                        95.0\ndirection          ...ntercept             0.018716\nroot_aligned           23.638386\nroot_individual_MSE    23.115959\nName: 18, dtype: object.root_aligned
+
+tests/test_engine.py:89: AssertionError
+______________________ test_external_reference[b3_b5_b8] _______________________
+
+case = 'b3_b5_b8'
+
+    @pytest.mark.parametrize("case",REF["case"].tolist())
+    def test_external_reference(case):
+     r=REF[REF["case"]==case].iloc[0];d=pd.read_csv(BASE/"data"/(case+".csv"))
+     a=fit_analysis(d,r.spec,"decrease" if r.direction=="lower" else "increase")
+     assert a["model"]=={"cics":"pooled","dics":"common_slope","dids":"separate"}[r.model]
+>    assert abs(a["crossing_months"]-r.root_aligned)<3e-5
+E    assert np.float64(0.8781716529202654) < 3e-05
+E     +  where np.float64(0.8781716529202654) = abs((18.677702903486725 - np.float64(19.55587455640699)))
+E     +    where np.float64(19.55587455640699) = case                    b3_b5_b8\nmodel                       dics\nspec                        95.0\ndirection          ...ntercept             0.018928\nroot_aligned           19.555875\nroot_individual_MSE    15.844875\nName: 19, dtype: object.root_aligned
+
+tests/test_engine.py:89: AssertionError
+______________________ test_external_reference[b3_b7_b8] _______________________
+
+case = 'b3_b7_b8'
+
+    @pytest.mark.parametrize("case",REF["case"].tolist())
+    def test_external_reference(case):
+     r=REF[REF["case"]==case].iloc[0];d=pd.read_csv(BASE/"data"/(case+".csv"))
+     a=fit_analysis(d,r.spec,"decrease" if r.direction=="lower" else "increase")
+     assert a["model"]=={"cics":"pooled","dics":"common_slope","dids":"separate"}[r.model]
+>    assert abs(a["crossing_months"]-r.root_aligned)<3e-5
+E    assert np.float64(0.9235810035577003) < 3e-05
+E     +  where np.float64(0.9235810035577003) = abs((19.082383101420177 - np.float64(20.005964104977878)))
+E     +    where np.float64(20.005964104977878) = case                    b3_b7_b8\nmodel                       dics\nspec                        95.0\ndirection          ...ntercept             0.023866\nroot_aligned           20.005964\nroot_individual_MSE    15.844875\nName: 20, dtype: object.root_aligned
+
+tests/test_engine.py:89: AssertionError
+______________________ test_external_reference[b4_b5_b7] _______________________
+
+case = 'b4_b5_b7'
+
+    @pytest.mark.parametrize("case",REF["case"].tolist())
+    def test_external_reference(case):
+     r=REF[REF["case"]==case].iloc[0];d=pd.read_csv(BASE/"data"/(case+".csv"))
+     a=fit_analysis(d,r.spec,"decrease" if r.direction=="lower" else "increase")
+     assert a["model"]=={"cics":"pooled","dics":"common_slope","dids":"separate"}[r.model]
+>    assert abs(a["crossing_months"]-r.root_aligned)<3e-5
+E    assert np.float64(0.5317649846175776) < 3e-05
+E     +  where np.float64(0.5317649846175776) = abs((25.303507446911528 - np.float64(25.835272431529106)))
+E     +    where np.float64(25.835272431529106) = case                    b4_b5_b7\nmodel                       dics\nspec                        95.0\ndirection          ...ntercept                  0.0\nroot_aligned           25.835272\nroot_individual_MSE    23.148042\nName: 21, dtype: object.root_aligned
+
+tests/test_engine.py:89: AssertionError
+______________________ test_external_reference[b4_b5_b8] _______________________
+
+case = 'b4_b5_b8'
+
+    @pytest.mark.parametrize("case",REF["case"].tolist())
+    def test_external_reference(case):
+     r=REF[REF["case"]==case].iloc[0];d=pd.read_csv(BASE/"data"/(case+".csv"))
+     a=fit_analysis(d,r.spec,"decrease" if r.direction=="lower" else "increase")
+     assert a["model"]=={"cics":"pooled","dics":"common_slope","dids":"separate"}[r.model]
+>    assert abs(a["crossing_months"]-r.root_aligned)<3e-5
+E    assert np.float64(0.5254878182328753) < 3e-05
+E     +  where np.float64(0.5254878182328753) = abs((15.0806357652199 - np.float64(15.606123583452776)))
+E     +    where np.float64(15.606123583452776) = case                    b4_b5_b8\nmodel                       dids\nspec                        95.0\ndirection          ...ntercept                  0.0\nroot_aligned           15.606124\nroot_individual_MSE    15.844875\nName: 22, dtype: object.root_aligned
+
+tests/test_engine.py:89: AssertionError
+______________________ test_external_reference[b4_b7_b8] _______________________
+
+case = 'b4_b7_b8'
+
+    @pytest.mark.parametrize("case",REF["case"].tolist())
+    def test_external_reference(case):
+     r=REF[REF["case"]==case].iloc[0];d=pd.read_csv(BASE/"data"/(case+".csv"))
+     a=fit_analysis(d,r.spec,"decrease" if r.direction=="lower" else "increase")
+     assert a["model"]=={"cics":"pooled","dics":"common_slope","dids":"separate"}[r.model]
+>    assert abs(a["crossing_months"]-r.root_aligned)<3e-5
+E    assert np.float64(0.4920331497910606) < 3e-05
+E     +  where np.float64(0.4920331497910606) = abs((15.436335643419932 - np.float64(15.928368793210993)))
+E     +    where np.float64(15.928368793210993) = case                    b4_b7_b8\nmodel                       dids\nspec                        95.0\ndirection          ...ntercept                  0.0\nroot_aligned           15.928369\nroot_individual_MSE    15.844875\nName: 23, dtype: object.root_aligned
+
+tests/test_engine.py:89: AssertionError
+______________________ test_external_reference[b5_b7_b8] _______________________
+
+case = 'b5_b7_b8'
+
+    @pytest.mark.parametrize("case",REF["case"].tolist())
+    def test_external_reference(case):
+     r=REF[REF["case"]==case].iloc[0];d=pd.read_csv(BASE/"data"/(case+".csv"))
+     a=fit_analysis(d,r.spec,"decrease" if r.direction=="lower" else "increase")
+     assert a["model"]=={"cics":"pooled","dics":"common_slope","dids":"separate"}[r.model]
+>    assert abs(a["crossing_months"]-r.root_aligned)<3e-5
+E    assert np.float64(0.5494903971933329) < 3e-05
+E     +  where np.float64(0.5494903971933329) = abs((14.77764171641741 - np.float64(15.327132113610743)))
+E     +    where np.float64(15.327132113610743) = case                    b5_b7_b8\nmodel                       dids\nspec                        95.0\ndirection          ...ntercept             0.678598\nroot_aligned           15.327132\nroot_individual_MSE    15.844875\nName: 24, dtype: object.root_aligned
+
+tests/test_engine.py:89: AssertionError
+______ test_published_external_reference[pavcnik2024_docetaxel_inverted] _______
+
+case = 'pavcnik2024_docetaxel_inverted'
+
+    @pytest.mark.parametrize('case',PUB['case'].tolist())
+    def test_published_external_reference(case):
+        row=PUB.set_index('case').loc[case]
+        data=pd.read_csv(BASE/'data'/f'{case}.csv')
+        r=fit_analysis(data,float(row.spec),'increase')
+        assert r['model']=={'cics':'pooled','dics':'common_slope','dids':'separate'}[row.model]
+>       assert abs(r['crossing_months']-row.root_aligned)<3e-5
+E       assert np.float64(0.2137870187309474) < 3e-05
+E        +  where np.float64(0.2137870187309474) = abs((24.66871023524043 - np.float64(24.882497253971376)))
+E        +    where np.float64(24.882497253971376) = model                dics\nspec                  1.5\np_slope          0.497088\np_intercept      0.143571\nroot_aligned    24.882497\nn                      21\nName: pavcnik2024_docetaxel_inverted, dtype: object.root_aligned
+
+tests/test_audit_regressions.py:106: AssertionError
+_______ test_published_external_reference[pavcnik2024_docetaxel_upright] _______
+
+case = 'pavcnik2024_docetaxel_upright'
+
+    @pytest.mark.parametrize('case',PUB['case'].tolist())
+    def test_published_external_reference(case):
+        row=PUB.set_index('case').loc[case]
+        data=pd.read_csv(BASE/'data'/f'{case}.csv')
+        r=fit_analysis(data,float(row.spec),'increase')
+        assert r['model']=={'cics':'pooled','dics':'common_slope','dids':'separate'}[row.model]
+>       assert abs(r['crossing_months']-row.root_aligned)<3e-5
+E       assert np.float64(0.18415367838915486) < 3e-05
+E        +  where np.float64(0.18415367838915486) = abs((29.299406167914892 - np.float64(29.483559846304047)))
+E        +    where np.float64(29.483559846304047) = model               cics\nspec                 1.5\np_slope         0.596281\np_intercept     0.788891\nroot_aligned    29.48356\nn                     21\nName: pavcnik2024_docetaxel_upright, dtype: object.root_aligned
+
+tests/test_audit_regressions.py:106: AssertionError
+______ test_published_external_reference[pavcnik2024_pemetrexed_inverted] ______
+
+case = 'pavcnik2024_pemetrexed_inverted'
+
+    @pytest.mark.parametrize('case',PUB['case'].tolist())
+    def test_published_external_reference(case):
+        row=PUB.set_index('case').loc[case]
+        data=pd.read_csv(BASE/'data'/f'{case}.csv')
+        r=fit_analysis(data,float(row.spec),'increase')
+        assert r['model']=={'cics':'pooled','dics':'common_slope','dids':'separate'}[row.model]
+>       assert abs(r['crossing_months']-row.root_aligned)<3e-5
+E       assert np.float64(0.3667934825896566) < 3e-05
+E        +  where np.float64(0.3667934825896566) = abs((29.458937571972626 - np.float64(29.825731054562283)))
+E        +    where np.float64(29.825731054562283) = model                cics\nspec                  1.2\np_slope          0.961852\np_intercept       0.74727\nroot_aligned    29.825731\nn                      21\nName: pavcnik2024_pemetrexed_inverted, dtype: object.root_aligned
+
+tests/test_audit_regressions.py:106: AssertionError
+______ test_published_external_reference[pavcnik2024_pemetrexed_upright] _______
+
+case = 'pavcnik2024_pemetrexed_upright'
+
+    @pytest.mark.parametrize('case',PUB['case'].tolist())
+    def test_published_external_reference(case):
+        row=PUB.set_index('case').loc[case]
+        data=pd.read_csv(BASE/'data'/f'{case}.csv')
+        r=fit_analysis(data,float(row.spec),'increase')
+        assert r['model']=={'cics':'pooled','dics':'common_slope','dids':'separate'}[row.model]
+>       assert abs(r['crossing_months']-row.root_aligned)<3e-5
+E       assert np.float64(0.4267200447110113) < 3e-05
+E        +  where np.float64(0.4267200447110113) = abs((32.587619478975746 - np.float64(33.01433952368676)))
+E        +    where np.float64(33.01433952368676) = model               cics\nspec                 1.2\np_slope         0.953867\np_intercept      0.89528\nroot_aligned    33.01434\nn                     21\nName: pavcnik2024_pemetrexed_upright, dtype: object.root_aligned
+
+tests/test_audit_regressions.py:106: AssertionError
+______ test_published_external_reference[pavcnik2024_sugammadex_inverted] ______
+
+case = 'pavcnik2024_sugammadex_inverted'
+
+    @pytest.mark.parametrize('case',PUB['case'].tolist())
+    def test_published_external_reference(case):
+        row=PUB.set_index('case').loc[case]
+        data=pd.read_csv(BASE/'data'/f'{case}.csv')
+        r=fit_analysis(data,float(row.spec),'increase')
+        assert r['model']=={'cics':'pooled','dics':'common_slope','dids':'separate'}[row.model]
+>       assert abs(r['crossing_months']-row.root_aligned)<3e-5
+E       assert np.float64(0.6527923419338535) < 3e-05
+E        +  where np.float64(0.6527923419338535) = abs((34.31856421594004 - np.float64(34.9713565578739)))
+E        +    where np.float64(34.9713565578739) = model                cics\nspec                  0.8\np_slope          0.934804\np_intercept      0.533834\nroot_aligned    34.971357\nn                      21\nName: pavcnik2024_sugammadex_inverted, dtype: object.root_aligned
+
+tests/test_audit_regressions.py:106: AssertionError
+______ test_published_external_reference[pavcnik2024_sugammadex_upright] _______
+
+case = 'pavcnik2024_sugammadex_upright'
+
+    @pytest.mark.parametrize('case',PUB['case'].tolist())
+    def test_published_external_reference(case):
+        row=PUB.set_index('case').loc[case]
+        data=pd.read_csv(BASE/'data'/f'{case}.csv')
+        r=fit_analysis(data,float(row.spec),'increase')
+        assert r['model']=={'cics':'pooled','dics':'common_slope','dids':'separate'}[row.model]
+>       assert abs(r['crossing_months']-row.root_aligned)<3e-5
+E       assert np.float64(0.6714810778097018) < 3e-05
+E        +  where np.float64(0.6714810778097018) = abs((34.73159367786893 - np.float64(35.40307475567863)))
+E        +    where np.float64(35.40307475567863) = model                cics\nspec                  0.8\np_slope          0.844781\np_intercept      0.551396\nroot_aligned    35.403075\nn                      21\nName: pavcnik2024_sugammadex_upright, dtype: object.root_aligned
+
+tests/test_audit_regressions.py:106: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_engine.py::test_external_reference[cics] - assert np.float6...
+FAILED tests/test_engine.py::test_external_reference[dics] - assert np.float6...
+FAILED tests/test_engine.py::test_external_reference[dids] - assert np.float6...
+FAILED tests/test_engine.py::test_external_reference[exp2] - assert np.float6...
+FAILED tests/test_engine.py::test_external_reference[exp4] - assert np.float6...
+FAILED tests/test_engine.py::test_external_reference[b2_b3_b4] - assert np.fl...
+FAILED tests/test_engine.py::test_external_reference[b2_b3_b5] - assert np.fl...
+FAILED tests/test_engine.py::test_external_reference[b2_b3_b7] - assert np.fl...
+FAILED tests/test_engine.py::test_external_reference[b2_b3_b8] - assert np.fl...
+FAILED tests/test_engine.py::test_external_reference[b2_b4_b5] - assert np.fl...
+FAILED tests/test_engine.py::test_external_reference[b2_b4_b7] - assert np.fl...
+FAILED tests/test_engine.py::test_external_reference[b2_b4_b8] - assert np.fl...
+FAILED tests/test_engine.py::test_external_reference[b2_b5_b7] - assert np.fl...
+FAILED tests/test_engine.py::test_external_reference[b2_b5_b8] - assert np.fl...
+FAILED tests/test_engine.py::test_external_reference[b2_b7_b8] - assert np.fl...
+FAILED tests/test_engine.py::test_external_reference[b3_b4_b5] - assert np.fl...
+FAILED tests/test_engine.py::test_external_reference[b3_b4_b7] - assert np.fl...
+FAILED tests/test_engine.py::test_external_reference[b3_b4_b8] - assert np.fl...
+FAILED tests/test_engine.py::test_external_reference[b3_b5_b7] - assert np.fl...
+FAILED tests/test_engine.py::test_external_reference[b3_b5_b8] - assert np.fl...
+FAILED tests/test_engine.py::test_external_reference[b3_b7_b8] - assert np.fl...
+FAILED tests/test_engine.py::test_external_reference[b4_b5_b7] - assert np.fl...
+FAILED tests/test_engine.py::test_external_reference[b4_b5_b8] - assert np.fl...
+FAILED tests/test_engine.py::test_external_reference[b4_b7_b8] - assert np.fl...
+FAILED tests/test_engine.py::test_external_reference[b5_b7_b8] - assert np.fl...
+FAILED tests/test_audit_regressions.py::test_published_external_reference[pavcnik2024_docetaxel_inverted]
+FAILED tests/test_audit_regressions.py::test_published_external_reference[pavcnik2024_docetaxel_upright]
+FAILED tests/test_audit_regressions.py::test_published_external_reference[pavcnik2024_pemetrexed_inverted]
+FAILED tests/test_audit_regressions.py::test_published_external_reference[pavcnik2024_pemetrexed_upright]
+FAILED tests/test_audit_regressions.py::test_published_external_reference[pavcnik2024_sugammadex_inverted]
+FAILED tests/test_audit_regressions.py::test_published_external_reference[pavcnik2024_sugammadex_upright]
+31 failed, 134 passed in 8.67s

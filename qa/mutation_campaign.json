@@ -1,0 +1,56 @@
+[
+  {
+    "mutation": "one_sided_alpha",
+    "exit_code": 1,
+    "detected_by_test_failure": true,
+    "last_lines": [
+      "FAILED tests/test_audit_regressions.py::test_published_external_reference[pavcnik2024_sugammadex_upright]",
+      "31 failed, 134 passed in 8.67s"
+    ]
+  },
+  {
+    "mutation": "pooling_threshold_loosened",
+    "exit_code": 1,
+    "detected_by_test_failure": true,
+    "last_lines": [
+      "FAILED tests/test_audit_regressions.py::test_published_external_reference[pavcnik2024_docetaxel_inverted]",
+      "3 failed, 162 passed in 8.61s"
+    ]
+  },
+  {
+    "mutation": "degenerate_check_removed",
+    "exit_code": 1,
+    "detected_by_test_failure": true,
+    "last_lines": [
+      "FAILED tests/test_audit_regressions.py::test_degenerate_no_numeric_crossing[100000000.0]",
+      "4 failed, 161 passed, 2 warnings in 8.66s"
+    ]
+  },
+  {
+    "mutation": "direction_sign_flipped",
+    "exit_code": 1,
+    "detected_by_test_failure": true,
+    "last_lines": [
+      "FAILED tests/test_risk_scenarios.py::test_challenge_goes_to_review - Assertio...",
+      "32 failed, 133 passed in 8.58s"
+    ]
+  },
+  {
+    "mutation": "independence_gate_removed",
+    "exit_code": 1,
+    "detected_by_test_failure": true,
+    "last_lines": [
+      "FAILED tests/test_engine.py::test_independence_not_assumed - AssertionError: ...",
+      "1 failed, 164 passed in 7.92s"
+    ]
+  },
+  {
+    "mutation": "out_of_spec_diagnostic_removed",
+    "exit_code": 1,
+    "detected_by_test_failure": true,
+    "last_lines": [
+      "FAILED tests/test_risk_scenarios.py::test_observed_out_of_spec_forces_review",
+      "1 failed, 164 passed in 8.11s"
+    ]
+  }
+]

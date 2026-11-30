@@ -1,0 +1,26 @@
+{
+  "one_sided_alpha": [
+    "stats.t.ppf(1-alpha,fit[\"df\"])",
+    "stats.t.ppf(1-alpha/2,fit[\"df\"])"
+  ],
+  "pooling_threshold_loosened": [
+    "ps<alpha_pool",
+    "ps<0.5"
+  ],
+  "degenerate_check_removed": [
+    "degenerate=fits[\"separate\"][\"rss\"]<=fits[\"separate\"][\"rss_tolerance\"]",
+    "degenerate=False"
+  ],
+  "direction_sign_flipped": [
+    "mean+(-1 if direction==\"decrease\" else 1)",
+    "mean+(1 if direction==\"decrease\" else -1)"
+  ],
+  "independence_gate_removed": [
+    "if context.get(\"independent_observations_confirmed\") is not True:reasons.append(\"INDEPENDENCE_NOT_CONFIRMED\")",
+    "if False:reasons.append(\"INDEPENDENCE_NOT_CONFIRMED\")"
+  ],
+  "out_of_spec_diagnostic_removed": [
+    "raw_oos=bool((y<spec).any()) if direction==\"decrease\" else bool((y>spec).any())",
+    "raw_oos=False"
+  ]
+}

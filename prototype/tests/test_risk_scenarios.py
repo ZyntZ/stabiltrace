@@ -59,3 +59,8 @@ def test_no_crossing_does_not_invent_crossing_factor(d,c):
  r=safe_analyze(d,1,context=c)
  assert r['analysis']['crossing_months'] is None
  assert 'statistical_crossing' not in r['requested_assessment']['limiting_factors']
+def test_observed_out_of_spec_forces_review(d,c):
+    d.loc[0,'value']=80.0
+    r=safe_analyze(d,95,context=c)
+    assert 'OBSERVED_OUT_OF_SPEC' in r['review_reasons']
+    assert r['requested_assessment'] is None
