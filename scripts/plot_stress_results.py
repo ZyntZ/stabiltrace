@@ -2,7 +2,6 @@ from pathlib import Path
 import pandas as pd
 import numpy as np
 root=Path(__file__).resolve().parents[1]
-# Retry the corrected plotting cell once both actual output files exist.
 import matplotlib.pyplot as plt
 def display(fig): pass
 plt.rcParams.update({'font.family':'DejaVu Sans','font.size':9,'axes.titlesize':11,'axes.labelsize':9,'axes.spines.top':False,'axes.spines.right':False,'axes.grid':False,'figure.dpi':120,'savefig.dpi':300})

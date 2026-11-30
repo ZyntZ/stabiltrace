@@ -1,9 +1,13 @@
 from pathlib import Path
 import re, json
-import pymupdf
+try:
+    import pymupdf
+except ImportError:
+    raise SystemExit('Нужен pymupdf: python -m pip install pymupdf')
 import pandas as pd
 ROOT=Path(__file__).resolve().parents[1]
 PDF=ROOT/'sources'/'pavcnik_supplement'/'pharmaceutics-3118075-supplementary.pdf'
+if not PDF.exists(): raise SystemExit('Нет '+str(PDF)+'. Скачайте Supplementary к DOI 10.3390/pharmaceutics16091117 (CC BY 4.0) и положите PDF в sources/pavcnik_supplement/.')
 doc=pymupdf.open(PDF)
 pat=r'([123])\s+(Inverted|Upright)\s+(0|3|6|9|12|18|24)\s+([0-9]+\.[0-9]+)\s+([0-9]+\.[0-9]+)\s+([0-9]+\.[0-9]+)'
 s5=re.findall(pat,doc[5].get_text());s4=re.findall(pat,doc[4].get_text())

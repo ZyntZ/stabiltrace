@@ -10,7 +10,9 @@ sys.path.insert(0,str(NEW));import stabiltrace.engine as new
 spec=importlib.util.spec_from_file_location('old_stabiltrace',OLD/'stabiltrace/__init__.py',submodule_search_locations=[str(OLD/'stabiltrace')]);pkg=importlib.util.module_from_spec(spec);sys.modules['old_stabiltrace']=pkg;spec.loader.exec_module(pkg)
 old=importlib.import_module('old_stabiltrace.engine')
 D=pd.read_csv(NEW/'data/synthetic_linear.csv');ctx=json.loads((NEW/'data/synthetic_context.json').read_text())
-design=json.loads((ROOT/'qa/holdout_design.json').read_text());seed=design['seed'];N=design['n'];rows=[];examples=[]
+dp=ROOT/'qa/holdout_design.json'
+if not dp.exists(): raise SystemExit('Нет qa/holdout_design.json: дизайн holdout-прогона в репозиторий не входит.')
+design=json.loads(dp.read_text());seed=design['seed'];N=design['n'];rows=[];examples=[]
 for item in design['cases']:
  scenario=item['id'];slopes=item['slopes'];req=item['request']
  rng=np.random.default_rng(seed if 'hetero' in scenario else seed+1);idx=np.repeat(np.arange(3),7);times=D.time_month.to_numpy()
